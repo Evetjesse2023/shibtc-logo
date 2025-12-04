@@ -1,0 +1,2 @@
+# shibtc-logo
+logo
